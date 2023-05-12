@@ -1,13 +1,15 @@
-**Bienvenidos****! UTENIANOS_Tercer_Semestre wiki!**
+**Bienvenidos****! A UTENIANOS_Tercer_Semestre wiki!**
 <p align="center" width="100%">
-    <img width="66%" src="https://postimg.cc/RJFrJN1q' target='_blank'><img src='https://i.postimg.cc/RJFrJN1q/equipo-utenianos-gif.gif' border='0' alt='equipo-utenianos-gif"> 
+    <img width="66%" src="https://postimg.cc/RJFrJN1q' target='_blank'><img src="https://i.postimg.cc/RJFrJN1q/equipo-utenianos-gif.gif" border='0' alt='equipo-utenianos-gif"> 
 </p>
 
 
 
+# Esta Wiki tiene como objetivo mostrar los ejercicios realizados en el Tercer Semestre UTN San Rafael. por el equipo UTENIANOS en los siguientes lenguajes:
 
 
-# Tercer Semestre UTN San Rafael.
+
+
 
 ## *JAVASCRIPT*
 
