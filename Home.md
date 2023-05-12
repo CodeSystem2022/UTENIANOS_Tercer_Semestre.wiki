@@ -14,7 +14,8 @@
 
 
 
-# Esta Wiki tiene como objetivo mostrar los ejercicios realizados en el Tercer Semestre UTN San Rafael, por el equipo UTENIANOS en los siguientes lenguajes:
+# Esta Wiki realizada por el equipo UTENIANOS en lenguaje markdown tiene como objetivo mostrar los ejercicios realizados en la Tecnicatura Superior en Programación del Tercer Semestre, UTN San Rafael, para la cátedra de Programación III y laboratorio III a cargo del Profesor Ariel Betancud en los siguientes lenguajes:
+
 
 
 
