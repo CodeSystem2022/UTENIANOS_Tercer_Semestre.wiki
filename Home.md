@@ -2,7 +2,7 @@
 ***
 **Bienvenidos****! A UTENIANOS_Tercer_Semestre wiki!**
 <p align="center" width="100%">
-    <img width="30
+    <img width="70
 ***
 %" src="https://i.postimg.cc/RJFrJN1q/equipo-utenianos-gif.gif' border='0' alt='equipo-utenianos-gif"> 
 </p>
