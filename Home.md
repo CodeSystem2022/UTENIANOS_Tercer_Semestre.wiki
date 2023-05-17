@@ -29,6 +29,7 @@
 *    ### 4. Ejercicios cuarta semana-Objetos
 
   ## *PYTHON*
+<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/tTfSQmJ4/20230517-1400471.gif' border='0' alt='20230517-1400471'/></a>
 
   *  ### 1. Ejercicios primera semana-Manejo de Excepciones
 *    ### 2. Ejercicios segunda semana-Manejo de Archivos
