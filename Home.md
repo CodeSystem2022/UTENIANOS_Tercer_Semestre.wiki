@@ -40,17 +40,17 @@
   ## *JAVA*
 
   *  ### 1. Ejercicios primera semana-Proyecto PC-MUNDO
-1.1 Dispositivo entrada
-1.2 Clase hija Ratón y la clase Teclado
-1.3 Clase Monitor 
-1.4 Clase Computadora
-1.5 Clase Orden Parte 1
-    Clase Orden Parte 2
-1.6- Método Main e importación de clase monitor HP,teclado HP, ratón HP y creación de objetos 
-   -Orden 1 clase computadora con agregado de variables computadora HP y herencia.
-   -Proyecto de orden 2 con lista nueva.
-Vídeo recomendado para la clase de Java primer semana 
-[ Curso certificación en Java](https://youtu.be/VXiCiPYqFMg)
+* 1.1 Dispositivo entrada
+* 1.2 Clase hija Ratón y la clase Teclado
+* 1.3 Clase Monitor 
+* 1.4 Clase Computadora
+* 1.5 Clase Orden Parte 1
+*     Clase Orden Parte 2
+* 1.6- Método Main e importación de clase monitor HP,teclado HP, ratón HP y creación de objetos 
+*    -Orden 1 clase computadora con agregado de variables computadora HP y herencia.
+*    -Orden 2 con lista nueva.
+* Vídeo recomendado para la clase de Java primer semana 
+* [ Curso certificación en Java](https://youtu.be/VXiCiPYqFMg)
 
 *    ### 2. Ejercicios segunda semana-Bloque 
 *    ### 3. Ejercicios tercera semana-ForEach, Autoboxing, Unboxing, Modificadores de acceso
