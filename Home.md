@@ -22,6 +22,7 @@
 
 
   ## *JAVASCRIPT*
+<a href='https://postimg.cc/9zCw6qrJ' target='_blank'><img src='https://i.postimg.cc/9zCw6qrJ/jsgif.gif' border='0' alt='jsgif'/></a>
 
   *  ### 1. Ejercicios primera semana-Ciclos
 *    ### 2. Ejercicios segunda semana-Arreglos
