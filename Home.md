@@ -54,6 +54,22 @@
 * [ Curso certificación en Java](https://youtu.be/VXiCiPYqFMg)
 
 *    ### 2. Ejercicios segunda semana-Bloque 
+* 1.1 Argumentos variables
+* 1.2 Manejo de Enumeraciones (enum)
+* 1.3 Pruebas de enum, con la creación de enum Continentes
+* 1.4 Manejo de bloques de código
+* 1.5 Documento para leer:[Seis lenguajes para desarrollo movil](https://frsrutneduar-my.sharepoint.com/:p:/g/personal/abetancud_frsr_utn_edu_ar/EVAx4-jufSBBhL78PNxNXpQBDUJnEoSqzwcT83fVWH6cIw?e=ZwR1Bp)
+* ¿Qué es una api?[Video recomendado:](https://youtu.be/u2Ms34GE14U)
+
+
+
+
+
+
+
+
+
+
 *    ### 3. Ejercicios tercera semana-ForEach, Autoboxing, Unboxing, Modificadores de acceso
 *    ### 4. Ejercicios cuarta semana Sobreescritura, Polimorfismo y instanceof.
 
