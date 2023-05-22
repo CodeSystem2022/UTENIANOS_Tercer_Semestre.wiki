@@ -96,39 +96,119 @@
                * 1.5 Uso de with, archivos y contexto Manager Parte 1
                * 1.6 Uso de with, archivos y contexto Manager Parte 2
                * Textos recomendados sobre: [Los 9 mejores frameworks para desarrollo web en 2022](https://frsrutneduar-my.sharepoint.com/:p:/g/personal/abetancud_frsr_utn_edu_ar/EfS2C9FdRdVKjrTAOSh4L2IBVV1u2Ao8IVLC-_aFsErljw?e=5spjXn)
-
-
-
-
-
-
-
 *    ### 3. Ejercicios tercera semana-Proyecto catalogo película
+               * 1.2 Creación de la clase: Película
+               * 1.3 Creación de la clase: catalogo_peliculas
+               * 1.4 Creación de: test_catalogo_peliculas
+               * 1.5 Comenzamos con las pruebas ingresando las otras clases, parte 1
+               * 1.6 Comenzamos con las pruebas ingresando las otras clases, parte 2
 *    ### 4. Ejercicios cuarta semana-Postgresql y Python
-*    ### 5. Ejercicios quinta semana
-*    ### 6. Ejercicios sexta semana
+               * 1.1 Instalación de Postgresql en window, investigar la instalación en otros sistemas
+               * 1.2 Creamos un base de datos llamada prueba_bd y cargamos una tabla con sus columnas
+               * 1.3 Consultas con código Query en Postgresql Parte 1
+               * 1.4 Consultas con código Query en Postgresql Parte 2
+               * 1.5 Instalación del módulo Postgresql en PyCharm
+               * 1.6 Conexión hacia la base de datos en Python con el método fetchall()
+               * 1.7 Cerramos la conexión y la consulta
+               * 1.8 Lectura recomendada:
+                Ciberseguridad:
+
+[Dark Web: herramienta de ciberseguridad](https://achirou.com/dark-web-herramienta-de-ciberseguridad/?utm_source=email-sendgrid&utm_medium=5088112&utm_campaign=2023-04-21&utm_term=24645730&utm_content=educational)
+              
+               *1.9  Video recomendado de temas generales, uno de ellos ¿Qué nube escoger AWS, GCP o Azure? y mucho más sobre AWS Amazon:
+
+[Video de YouTube](https://www.youtube.com/live/DLtTfxQy3Oo?feature=share)
+*    ### 5. Ejercicios quinta semana Registros con Postgresql y Python
+               * 5.1 Uso de with y psycopg2
+               * 5.2 Función fetchone en psycopg2
+               * 5.3 Función fechall en psycopg2 Parte 1 y 2
+               * 5.4 Insertar un registro con psycopg2
+               * 5.5 Insertar varios registros 
+               * 5.6 Actualizar o modificar un registro
+               * 5.7 Actualizar o modificar varios registros
+               * 5.8 Eliminar un registro
+               * 5.9 Eliminar varios registros
+
+*    ### 6. Ejercicios sexta semana Transacciones en Postgresql y Python
+               * 6.1 Corrección de mensajes de error en Postgres: Parte 1 y 2
+               * 6.2 Manejo de transacciones (Manualmente): Parte 1, 2, 3 y 4
+               * 6.3 Manejo de transacciones con with (Automáticamente)
+               * Video recomendado Crea una APP con PYTHON y CHATGPT desde cero : 
+(https://youtu.be/6Wu9-v6Wfy0)
+
+
+
 
   ## *JAVA*
 <a href='https://postimg.cc/ppWppbvv' target='_blank'><img src='https://i.postimg.cc/ppWppbvv/javagif.gif' border='0' alt='javagif'/></a>
   *  ### 1. Ejercicios primera semana-Proyecto PC-MUNDO
-          * 1.1 Dispositivo entrada
-          * 1.2 Clase hija Ratón y la clase Teclado
-          * 1.3 Clase Monitor 
-          * 1.4 Clase Computadora
-          * 1.5 Clase Orden Parte 1
-          *     Clase Orden Parte 2
-          * 1.6- Método Main e importación de clase monitor HP,teclado HP, ratón HP y creación de objetos 
-          *    -Orden 1 clase computadora con agregado de variables computadora HP y herencia.
-          *    -Orden 2 con lista nueva.
-          * Vídeo recomendado para la clase de Java primer semana [ Curso certificación en Java](https://youtu.be/VXiCiPYqFMg)
+             * 1.1 Dispositivo entrada
+             * 1.2 Clase hija Ratón y la clase Teclado
+             * 1.3 Clase Monitor 
+             * 1.4 Clase Computadora
+             * 1.5 Clase Orden Parte 1
+             *     Clase Orden Parte 2
+             * 1.6- Método Main e importación de clase monitor HP,teclado HP, ratón HP y creación de objetos 
+             *    -Orden 1 clase computadora con agregado de variables computadora HP y herencia.
+             *    -Orden 2 con lista nueva.
+             * Vídeo recomendado para la clase de Java primer semana [ Curso certificación en Java](https://youtu.be/VXiCiPYqFMg)
 
-          *    ### 2. Ejercicios segunda semana-Bloque 
-          * 1.1 Argumentos variables
-* 1.2 Manejo de Enumeraciones (enum)
-* 1.3 Pruebas de enum, con la creación de enum Continentes
-* 1.4 Manejo de bloques de código
-* 1.5 Documento para leer:[Seis lenguajes para desarrollo movil](https://frsrutneduar-my.sharepoint.com/:p:/g/personal/abetancud_frsr_utn_edu_ar/EVAx4-jufSBBhL78PNxNXpQBDUJnEoSqzwcT83fVWH6cIw?e=ZwR1Bp)
-* ¿Qué es una api?[Video recomendado:](https://youtu.be/u2Ms34GE14U)
+*    ### 2. Ejercicios segunda semana-Bloque 
+             * 1.1 Argumentos variables
+             * 1.2 Manejo de Enumeraciones (enum)
+             * 1.3 Pruebas de enum, con la creación de enum Continentes
+             * 1.4 Manejo de bloques de código
+             * 1.5 Documento para leer:[Seis lenguajes para desarrollo movil]
+(https://frsrutneduar- my.sharepoint.com/:p:/g/personal/abetancud_frsr_utn_edu_ar/EVAx4-jufSBBhL78PNxNXpQBDUJnEoSqzwcT83fVWH6cIw?e=ZwR1Bp)
+             
+            * ¿Qué es una api?[Video recomendado:](https://youtu.be/u2Ms34GE14U)
+*    ### 3. Ejercicios tercera semana forEach, Autoboxing, Unboxing, Modificadores de acceso
+            * 1.1 Manejo del forEach Parte 1 y 2
+            * 1.2 Autoboxing y Unboxing Parte 1 y 2
+            * 1.3 Modificadores de acceso public
+            * 1.4 Modificadores de acceso protected 
+            * 1.5 Modificadores de acceso default o package
+            * 1.6 Modificador de acceso private
+            * Lectura recomendada:
+
+[¿Qué es la caché y cómo se usa en la programación? (guía completa)](https://ed.team/blog/que-es-la-cache-y-como-se-usa-en-la-programacion-guia-completa?utm_source=sendinblue&utm_campaign=_Newsletter_34__Qu_es_la_cach_y_cmo_se_usa_en_la_programacin_-_NO_Premium&utm_medium=email)
+           
+            * Video recomendado ¿Qué son los contenedores, Docker y Kubernetes?: https://youtu.be/gjRoNFopFig
+*    ### 4. Ejercicios cuarta semana Sobreescritura, Polimorfismo y instanceof
+            * 1.1 Sobreescritura de métodos Overriding
+            * 1.2 Ejercicio: Sobreescritura de métodos Overriding Parte 1 y 2
+            * 1.3 Polimorfismo Parte 1 y 2
+            * 1.4 Polimorfismo paso a paso
+            * 1.5 Instance of Parte 1 y 2
+            * 1.6 Ejercicio con instanceof Parte 1 y 2
+            * Lectura recomendada: 
+[9 Principales tendencias en Ciberseguridad en el 2023](https://achirou.com/principales-tendencias-en-ciberseguridad/?utm_content=educational&utm_source=email-sendgrid&utm_medium=5088112&utm_campaign=2023-05-01&utm_term=24645730)
+
+*    ### 5. Ejercicios quinta semana Conversión de objetos, Downcasting, Upcasting, hashcode, equals, abstracción
+            * 5.1 Conversión de objetos (Casting)
+            * 5.2 Pruebas con Downcasting y Upcasting: Parte 1 y 2 
+            * 5.3 Creamos la clase Object
+            * 5.4 Hashcode y equals
+            * 5.5 Clases Abstractas (abstract) Parte 1, 2 y 3
+            * Lectura recomendada:
+[TIPESCRIPT](https://ed.team/blog/que-es-typescript-y-por-que-debes-aprenderlo?utm_source=sendinblue&utm_campaign=%20Newsletter%2046%20%20Qu%20es%20TypeScript%20-%20no%20Premium%20y%20segmentos&utm_medium=email)
+
+*    ### 6. Ejercicios sexta semana Docker nueva herramienta de trabajo en programación 
+            * 6.1 Hoy veremos Docker: Instalación en Windows
+            * 6.2 Instalación en Linux y comienzo de curso Docker: Canal Pelado Nerd
+ (https://youtu.be/CV_Uf3Dq-EU)
+
+            * 6.3 Curso profundo de Docker: Canal HolaMundo (Recomendado)
+  https://youtu.be/4Dko5W96WHg
+
+            * 6.4 La explicación que se necesita para Docker: Canal Ringa Tech 
+   https://youtu.be/9eTVZwMZJsA
+
+             * 6.5 Por qué separar tus contenedores en Docker
+   https://youtu.be/dPh2C6kswPQ 
+
+            *6.7 Un último video recomendado por si algo no entendiste:
+https://youtu.be/hQgvt-s-AHQ
 
 
 
@@ -136,13 +216,6 @@
 
 
 
-
-
-
-*    ### 3. Ejercicios tercera semana-ForEach, Autoboxing, Unboxing, Modificadores de acceso
-*    ### 4. Ejercicios cuarta semana Sobreescritura, Polimorfismo y instanceof.
-*    ### 5. Ejercicios quinta semana
-*    ### 6. Ejercicios sexta semana
 
 ***
 
