@@ -76,7 +76,7 @@
                 * 6.2 Método Get y Set: Parte Get y Parte Set
                 * 6.3 hoisting y clases: Parte 1 y 2
                 * 6.4 Herencia: Parte 1 y 2
-       
+*    ### 7. Ejercicios séptima semana  
 
   ## *PYTHON*
 <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/tTfSQmJ4/20230517-1400471.gif' border='0' alt='20230517-1400471'/></a>
@@ -135,7 +135,7 @@
                * 6.3 Manejo de transacciones con with (Automáticamente)
                * Video recomendado Crea una APP con PYTHON y CHATGPT desde cero : 
 (https://youtu.be/6Wu9-v6Wfy0)
-
+*    ### 7. Ejercicios séptima semana
 
 
 
@@ -210,7 +210,7 @@
             *6.7 Un último video recomendado por si algo no entendiste:
 https://youtu.be/hQgvt-s-AHQ
 
-
+*    ### 7. Ejercicios séptima semana 
 
 
 
