@@ -243,9 +243,25 @@
             *6.7 Un último video recomendado por si algo no entendiste:
 https://youtu.be/hQgvt-s-AHQ
 
-*    ### 7. Ejercicios séptima semana 
+*    ### 7. Ejercicios séptima semana Interfaces en Java
+            * 7.1 Manejo de Interfaces Parte 1
+            * 7.2 Manejo de Interfaces Parte 2
+            * 7.3 Manejo de Interfaces Parte 3
+            * 7.4 Manejo de Interfaces Parte 4
+            * 7.5 Pruebas: Parte 1 y 2
 
-
+*    ### 8. Ejercicios octava semana Excepciones en Java
+            * 8.1 Introducción a JavaBeans -> Creación del JavaBeans
+            * 8.2 Pruebas del JavaBeans
+            * 8.3 Comenzamos Con Excepciones -> Parte 1, 2 , 3 y 4
+![image](https://github.com/CodeSystem2022/UTENIANOS_Tercer_Semestre/assets/98441984/890834d1-81b7-469e-821a-114d468d281e)
+![image](https://github.com/CodeSystem2022/UTENIANOS_Tercer_Semestre/assets/98441984/5f9cb1fe-1450-472d-9f1a-f3a95dc3f8e4)
+            * 8.4 Creamos nuestra propia excepción -> Parte 1, 2 y 3
+            * 8.5 Comenzamos a hacer pruebas con RuntimeException (unchecked)
+            * 8.6 Agregamos el finally y catch
+Video recomendado de hoy:
+(https://youtu.be/jf4Ut1vZQBw)
+ 
 
 
 
