@@ -76,7 +76,23 @@
                 * 6.2 Método Get y Set: Parte Get y Parte Set
                 * 6.3 hoisting y clases: Parte 1 y 2
                 * 6.4 Herencia: Parte 1 y 2
-*    ### 7. Ejercicios séptima semana  
+*    ### 7. Ejercicios séptima semana Clases Parte 2
+                * 7.1 Heredar métodos
+                * 7.2 Sobreescritura
+                * 7.3 Clase Object, toString, sobreescritura y Polimorfismo
+*    ### 7. Ejercicios octava semana Static  
+                * 8.1 Palabra static con métodos: Parte 1 y 2
+                * 8.2 Atributos estáticos
+                * 8.3 Atributos estáticos vs No estáticos
+                * 8.4 Uso de la palabra static: Parte 1 y 2
+                * 8.5 Creación de constantes estáticas
+              
+             
+
+ 
+
+
+
 
   ## *PYTHON*
 <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/tTfSQmJ4/20230517-1400471.gif' border='0' alt='20230517-1400471'/></a>
@@ -135,7 +151,24 @@
                * 6.3 Manejo de transacciones con with (Automáticamente)
                * Video recomendado Crea una APP con PYTHON y CHATGPT desde cero : 
 (https://youtu.be/6Wu9-v6Wfy0)
-*    ### 7. Ejercicios séptima semana
+*    ### 7. Ejercicios séptima semana Capa de Datos: Logging y Postgresql Parte 1
+                * 7.1 Explicación con el diagrama de clase UML (Tarea: hacer el diagrama UML)
+                * 7.2 Manejo de logging: Parte 1
+                * 7.3 Manejo de logging: Parte 2
+                * 7.5 Video de otro proyecto llamado: Partículas
+*    ### 8. Ejercicios octava semana Capa de Datos: Logging y Postgresql Parte 2
+                * 8.1 Creación de la Clase Persona
+                * 8.2 Prueba de la Clase Persona
+                * 8.3 Creación de la Clase Conexion: Parte 1, 2 y 3
+                * 8.4 Comienzo de la creación de la Clase PersonaDAO
+                * Presentación del tutor Daniel Guerrero Aquí tienes el video de esta clase, que te recomendamos:
+(https://youtu.be/uMF7rcTKMHM)
+
+  
+
+
+
+
 
 
 
