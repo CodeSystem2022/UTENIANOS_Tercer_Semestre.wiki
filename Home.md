@@ -261,6 +261,9 @@ https://youtu.be/hQgvt-s-AHQ
             * 8.6 Agregamos el finally y catch
 Video recomendado de hoy:
 (https://youtu.be/jf4Ut1vZQBw)
+
+Video para ver super recomendado de Píldoras informáticas..
+https://www.youtube.com/watch?v=QSohwTY04Go
  
 
 
