@@ -80,7 +80,7 @@
                 * 7.1 Heredar métodos
                 * 7.2 Sobreescritura
                 * 7.3 Clase Object, toString, sobreescritura y Polimorfismo
-*    ### 7. Ejercicios octava semana Static  
+*    ### 8. Ejercicios octava semana Static  
                 * 8.1 Palabra static con métodos: Parte 1 y 2
                 * 8.2 Atributos estáticos
                 * 8.3 Atributos estáticos vs No estáticos
