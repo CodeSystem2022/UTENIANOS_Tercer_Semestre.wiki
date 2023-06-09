@@ -86,7 +86,7 @@
                 * 8.3 Atributos estáticos vs No estáticos
                 * 8.4 Uso de la palabra static: Parte 1 y 2
                 * 8.5 Creación de constantes estáticas
-              
+*    ### 9. Ejercicios novena semana            
              
 
  
@@ -163,7 +163,7 @@
                 * 8.4 Comienzo de la creación de la Clase PersonaDAO
                 * Presentación del tutor Daniel Guerrero Aquí tienes el video de esta clase, que te recomendamos:
 (https://youtu.be/uMF7rcTKMHM)
-
+*    ### 9. Ejercicios novena semana
   
 
 
@@ -264,7 +264,7 @@ Video recomendado de hoy:
 
 Video para ver super recomendado de Píldoras informáticas..
 https://www.youtube.com/watch?v=QSohwTY04Go
- 
+*    ### 9. Ejercicios novena semana
 
 
 
