@@ -163,12 +163,14 @@
                 * 8.4 Comienzo de la creación de la Clase PersonaDAO
                 * Presentación del tutor Daniel Guerrero Aquí tienes el video de esta clase, que te recomendamos:
 (https://youtu.be/uMF7rcTKMHM)
-*    ### 9. Ejercicios novena semana
-  
+*    ### 9. Ejercicios novena semana Capa de Datos Parte 3
 
-
-
-
+             * 9.1 En la clase PersonaDao: método seleccionar
+             * 9.2 Prueba método seleccionar
+             * 9.3 Método Insertar
+             * 9.4 Método Actualizar
+             * 9.5 Método Eliminar
+             * 9.6 Haciendo pruebas y eliminando errores
 
 
 
@@ -278,6 +280,10 @@ https://www.youtube.com/watch?v=QSohwTY04Go
             * 9.7 Agregamos try catch para las excepciones
             * 9.8 Factorizamos el código a través del método mostrarMenu
             * 9.9 Función ejecutarOperacion y pruebas
+Video recomendado de hoy:
+https://youtu.be/hnMkZWflFu8
+
+https://ed.team/blog/7-herramientas-de-ia-que-debes-usar-o-te-reemplazaran?utm_source=brevo&utm_campaign=%20Newsletter%2097%20%20herramientas%20de%20IA%20%20no%20premium&utm_medium=email
 ***
 
 ***
