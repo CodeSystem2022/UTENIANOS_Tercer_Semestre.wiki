@@ -95,7 +95,7 @@
                 * 9.6 Prueba Clase Persona
                 * 9.7 Prueba Clase Empleado
                 * 9.8 Prueba Clase Cliente
-             
+
 
  
 
@@ -181,11 +181,20 @@
              * 9.4 Método Actualizar
              * 9.5 Método Eliminar
              * 9.6 Haciendo pruebas y eliminando errores
+*    ### 10. Ejercicios décima semana Pool de conexiones con Python y Postgresql
+                * 10.1 POOL DE CONEXIONES CON PYTHON Y POSTGRESQL: Parte 1 y 2
+![image](https://github.com/CodeSystem2022/UTENIANOS_Tercer_Semestre/assets/98441984/a6ece48b-397f-4e38-8102-d03deaffcee3)
+                * 10.2 Obtener una conexión a partir del Pool: Parte 1 y 2
+                * 10.3 Pruebas creando objetos del Pool de conexiones
+                * 10.4 Un programador se forma con la practica 
+https://youtu.be/VQo6gj7-hw8
 
 
 
-  ## *JAVA*
+  
+   ## *JAVA*
 <a href='https://postimg.cc/ppWppbvv' target='_blank'><img src='https://i.postimg.cc/ppWppbvv/javagif.gif' border='0' alt='javagif'/></a>
+
   *  ### 1. Ejercicios primera semana-Proyecto PC-MUNDO
              * 1.1 Dispositivo entrada
              * 1.2 Clase hija Ratón y la clase Teclado
