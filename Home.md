@@ -107,6 +107,8 @@
 
  *  ### 1. Ejercicios primera semana
                * 1.1 Manejo de Excepciones
+![image](https://github.com/CodeSystem2022/UTENIANOS_Tercer_Semestre/assets/98441984/4823bfc5-bd7b-4957-9f13-1b58e94000b6)
+
                * 1.2 Procesamiento de excepciones
                * 1.3 Procesar clases de exception más específicas
                * 1.4 Más de procedimientos de excepciones
