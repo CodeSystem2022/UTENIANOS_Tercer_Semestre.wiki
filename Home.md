@@ -95,15 +95,23 @@
                 * 9.6 Prueba Clase Persona
                 * 9.7 Prueba Clase Empleado
                 * 9.8 Prueba Clase Cliente
-
-
+*    ### 10. Ejercicios décima semana Proyecto Ventas
+                * 10.1 Introducción al sistema de ventas
+![image](https://github.com/CodeSystem2022/UTENIANOS_Tercer_Semestre/assets/98441984/1637f64a-82f1-45cc-8ea3-327581ff1295)
+                * 10.2 Creamos la Clase Producto -> Usamos Template Literals
+                * 10.3 Prueba de la Clase Producto
+                * 10.4 Creamos la Clase Orden -> Parte 1 y 2
+                * 10.5 Pruebas con la relación de Agregación
  
 
 
 
 
-  ## *PYTHON*
-<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/tTfSQmJ4/20230517-1400471.gif' border='0' alt='20230517-1400471'/></a>
+
+
+ 
+ ## *PYTHON*
+<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/nc77SpwX/javagif.gif' border='0' alt='javagif'/></a><br /><a href='https://postimages.org/es/'>free image hosting</a><br />
 
  *  ### 1. Ejercicios primera semana
                * 1.1 Manejo de Excepciones
@@ -190,11 +198,9 @@
 https://youtu.be/VQo6gj7-hw8
 
 
+  ## *JAVA*
 
-  
-   ## *JAVA*
-<a href='https://postimg.cc/ppWppbvv' target='_blank'><img src='https://i.postimg.cc/ppWppbvv/javagif.gif' border='0' alt='javagif'/></a>
-
+<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/nc77SpwX/javagif.gif' border='0' alt='javagif'/></a>
   *  ### 1. Ejercicios primera semana-Proyecto PC-MUNDO
              * 1.1 Dispositivo entrada
              * 1.2 Clase hija Ratón y la clase Teclado
@@ -303,6 +309,14 @@ Video recomendado de hoy:
 https://youtu.be/hnMkZWflFu8
 
 https://ed.team/blog/7-herramientas-de-ia-que-debes-usar-o-te-reemplazaran?utm_source=brevo&utm_campaign=%20Newsletter%2097%20%20herramientas%20de%20IA%20%20no%20premium&utm_medium=email
+*    ### 10. Ejercicios décima semana Proyecto Listar Personas 
+           * 10.1 UML y Introducción a la aplicación de Listar Personas
+![image](https://github.com/CodeSystem2022/UTENIANOS_Tercer_Semestre/assets/98441984/8e32f00c-ceb3-4c71-bd54-b6bf8e1ad183)
+           * 10.2 Creación de la clase Persona -> Parte 1, 2 y 3
+           * 10.3 Creamos el Menu -> Parte 1 y 2
+           * 10.4 Agregamos el try catch y el método ejecutarOperación() Incorporamos lambda y el método por referencia
+
+
 ***
 
 ***
