@@ -111,8 +111,7 @@
 
  
  ## *PYTHON*
-<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/nc77SpwX/javagif.gif' border='0' alt='javagif'/></a><br /><a href='https://postimages.org/es/'>free image hosting</a><br />
-
+<a href="https://postimages.org/" target="_blank"><img src="https://i.postimg.cc/2yMr9TPh/Phytongif.gif" alt="Phytongif"/></a>
  *  ### 1. Ejercicios primera semana
                * 1.1 Manejo de Excepciones
 ![image](https://github.com/CodeSystem2022/UTENIANOS_Tercer_Semestre/assets/98441984/4823bfc5-bd7b-4957-9f13-1b58e94000b6)
@@ -147,7 +146,7 @@
                * 1.8 Lectura recomendada:
                 Ciberseguridad:
 
-[Dark Web: herramienta de ciberseguridad](https://achirou.com/dark-web-herramienta-de-ciberseguridad/?utm_source=email-sendgrid&utm_medium=5088112&utm_campaign=2023-04-21&utm_term=24645730&utm_content=educational)
+[Dark Web: herramienta de ciberseguridad (https://achirou.com/dark-web-herramienta-de-ciberseguridad/?utm_source=email-sendgrid&utm_medium=5088112&utm_campaign=2023-04-21&utm_term=24645730&utm_content=educational)
               
                *1.9  Video recomendado de temas generales, uno de ellos ¿Qué nube escoger AWS, GCP o Azure? y mucho más sobre AWS Amazon:
 
@@ -195,6 +194,7 @@
                 * 10.2 Obtener una conexión a partir del Pool: Parte 1 y 2
                 * 10.3 Pruebas creando objetos del Pool de conexiones
                 * 10.4 Un programador se forma con la practica 
+
 https://youtu.be/VQo6gj7-hw8
 
 
