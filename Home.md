@@ -146,8 +146,9 @@
                * 1.8 Lectura recomendada:
                 Ciberseguridad:
 
-[Dark Web: herramienta de ciberseguridad (https://achirou.com/dark-web-herramienta-de-ciberseguridad/?utm_source=email-sendgrid&utm_medium=5088112&utm_campaign=2023-04-21&utm_term=24645730&utm_content=educational)
-              
+[Dark Web: herramienta de ciberseguridad]
+      
+https://achirou.com/dark-web-herramienta-de-ciberseguridad/        
                *1.9  Video recomendado de temas generales, uno de ellos ¿Qué nube escoger AWS, GCP o Azure? y mucho más sobre AWS Amazon:
 
 [Video de YouTube](https://www.youtube.com/live/DLtTfxQy3Oo?feature=share)
@@ -167,7 +168,8 @@
                * 6.2 Manejo de transacciones (Manualmente): Parte 1, 2, 3 y 4
                * 6.3 Manejo de transacciones con with (Automáticamente)
                * Video recomendado Crea una APP con PYTHON y CHATGPT desde cero : 
-(https://youtu.be/6Wu9-v6Wfy0)
+
+[Video de YouTube](https://youtu.be/6Wu9-v6Wfy0)
 *    ### 7. Ejercicios séptima semana Capa de Datos: Logging y Postgresql Parte 1
                 * 7.1 Explicación con el diagrama de clase UML (Tarea: hacer el diagrama UML)
                 * 7.2 Manejo de logging: Parte 1
@@ -179,7 +181,8 @@
                 * 8.3 Creación de la Clase Conexion: Parte 1, 2 y 3
                 * 8.4 Comienzo de la creación de la Clase PersonaDAO
                 * Presentación del tutor Daniel Guerrero Aquí tienes el video de esta clase, que te recomendamos:
-(https://youtu.be/uMF7rcTKMHM)
+
+[Video de YouTube]  (https://youtu.be/IvMKwI-H03A)
 *    ### 9. Ejercicios novena semana Capa de Datos Parte 3
 
              * 9.1 En la clase PersonaDao: método seleccionar
@@ -214,11 +217,11 @@ https://youtu.be/VQo6gj7-hw8
              * Vídeo recomendado para la clase de Java primer semana [ Curso certificación en Java](https://youtu.be/VXiCiPYqFMg)
 
 *    ### 2. Ejercicios segunda semana-Bloque 
-             * 1.1 Argumentos variables
-             * 1.2 Manejo de Enumeraciones (enum)
-             * 1.3 Pruebas de enum, con la creación de enum Continentes
-             * 1.4 Manejo de bloques de código
-             * 1.5 Documento para leer:[Seis lenguajes para desarrollo movil]
+             * 2.1 Argumentos variables
+             * 2.2 Manejo de Enumeraciones (enum)
+             * 2.3 Pruebas de enum, con la creación de enum Continentes
+             * 2.4 Manejo de bloques de código
+             * 2.5 Documento para leer:[Seis lenguajes para desarrollo movil]
 (https://frsrutneduar- my.sharepoint.com/:p:/g/personal/abetancud_frsr_utn_edu_ar/EVAx4-jufSBBhL78PNxNXpQBDUJnEoSqzwcT83fVWH6cIw?e=ZwR1Bp)
              
             * ¿Qué es una api?[Video recomendado:](https://youtu.be/u2Ms34GE14U)
@@ -235,12 +238,12 @@ https://youtu.be/VQo6gj7-hw8
            
             * Video recomendado ¿Qué son los contenedores, Docker y Kubernetes?: https://youtu.be/gjRoNFopFig
 *    ### 4. Ejercicios cuarta semana Sobreescritura, Polimorfismo y instanceof
-            * 1.1 Sobreescritura de métodos Overriding
-            * 1.2 Ejercicio: Sobreescritura de métodos Overriding Parte 1 y 2
-            * 1.3 Polimorfismo Parte 1 y 2
-            * 1.4 Polimorfismo paso a paso
-            * 1.5 Instance of Parte 1 y 2
-            * 1.6 Ejercicio con instanceof Parte 1 y 2
+            * 4.1 Sobreescritura de métodos Overriding
+            * 4.2 Ejercicio: Sobreescritura de métodos Overriding Parte 1 y 2
+            * 4.3 Polimorfismo Parte 1 y 2
+            * 4.4 Polimorfismo paso a paso
+            * 4.5 Instance of Parte 1 y 2
+            * 4.6 Ejercicio con instanceof Parte 1 y 2
             * Lectura recomendada: 
 [9 Principales tendencias en Ciberseguridad en el 2023](https://achirou.com/principales-tendencias-en-ciberseguridad/?utm_content=educational&utm_source=email-sendgrid&utm_medium=5088112&utm_campaign=2023-05-01&utm_term=24645730)
 
