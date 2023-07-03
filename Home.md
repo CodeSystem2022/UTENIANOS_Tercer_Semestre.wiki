@@ -191,7 +191,7 @@ https://achirou.com/dark-web-herramienta-de-ciberseguridad/
              * 9.4 Método Actualizar
              * 9.5 Método Eliminar
              * 9.6 Haciendo pruebas y eliminando errores
-*    ### 10. Ejercicios décima semana Pool de conexiones con Python y Postgresql
+*    ### 10. Ejercicios décima semana Pool de  con Python y Postgresql
                 * 10.1 POOL DE CONEXIONES CON PYTHON Y POSTGRESQL: Parte 1 y 2
 ![image](https://github.com/CodeSystem2022/UTENIANOS_Tercer_Semestre/assets/98441984/a6ece48b-397f-4e38-8102-d03deaffcee3)
                 * 10.2 Obtener una conexión a partir del Pool: Parte 1 y 2
@@ -200,7 +200,14 @@ https://achirou.com/dark-web-herramienta-de-ciberseguridad/
 
 https://youtu.be/VQo6gj7-hw8
 
-
+*    ### Clase 11 Pool de conexiones con Python y Postgresql -> Parte 2
+![image](https://github.com/CodeSystem2022/UTENIANOS_Tercer_Semestre/assets/98441984/98048b33-3b22-403a-9911-90c009c53b3b)
+         * 11.1 Método liberarConexion()
+         * 11.2 Método cerrarConexiones()
+         * 11.3 Creamos la Clase CursorDelPool -> Parte 1 y 2
+         * 11.4 Pruebas del CursorDelPool -> Parte 1 y 2
+         * 11.5 Pruebas de personaDAO -> Parte 1 y 2
+         * 
   ## *JAVA*
 
 <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/nc77SpwX/javagif.gif' border='0' alt='javagif'/></a>
