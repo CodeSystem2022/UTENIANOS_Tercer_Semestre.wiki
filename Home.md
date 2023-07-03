@@ -103,9 +103,10 @@
                 * 10.4 Creamos la Clase Orden -> Parte 1 y 2
                 * 10.5 Pruebas con la relación de Agregación
  *      ### Ejercicios semana 11 y 12 no hay actividades para cargar en .js.
+
  
  ## *PYTHON*
-<a href="https://postimages.org/" target="_blank"><img src="https://i.postimg.cc/2yMr9TPh/Phytongif.gif" alt="Phytongif"/></a>
+<a href='https://postimg.cc/kBVGwN5T' target='_blank'><img src='https://i.postimg.cc/kBVGwN5T/Phytongif.gif' border='0' alt='Phytongif'/></a>
  *  ### 1. Ejercicios primera semana
                * 1.1 Manejo de Excepciones
 ![image](https://github.com/CodeSystem2022/UTENIANOS_Tercer_Semestre/assets/98441984/4823bfc5-bd7b-4957-9f13-1b58e94000b6)
