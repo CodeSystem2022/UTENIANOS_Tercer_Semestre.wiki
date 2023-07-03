@@ -102,13 +102,7 @@
                 * 10.3 Prueba de la Clase Producto
                 * 10.4 Creamos la Clase Orden -> Parte 1 y 2
                 * 10.5 Pruebas con la relación de Agregación
- 
-
-
-
-
-
-
+ *      ### Ejercicios semana 11 y 12 no hay actividades para cargar en .js.
  
  ## *PYTHON*
 <a href="https://postimages.org/" target="_blank"><img src="https://i.postimg.cc/2yMr9TPh/Phytongif.gif" alt="Phytongif"/></a>
@@ -207,7 +201,7 @@ https://youtu.be/VQo6gj7-hw8
          * 11.3 Creamos la Clase CursorDelPool -> Parte 1 y 2
          * 11.4 Pruebas del CursorDelPool -> Parte 1 y 2
          * 11.5 Pruebas de personaDAO -> Parte 1 y 2
-         * 
+*        ### Clase 12 no hay actividades para cargar en .py.
   ## *JAVA*
 
 <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/nc77SpwX/javagif.gif' border='0' alt='javagif'/></a>
@@ -325,7 +319,21 @@ https://ed.team/blog/7-herramientas-de-ia-que-debes-usar-o-te-reemplazaran?utm_s
            * 10.2 Creación de la clase Persona -> Parte 1, 2 y 3
            * 10.3 Creamos el Menu -> Parte 1 y 2
            * 10.4 Agregamos el try catch y el método ejecutarOperación() Incorporamos lambda y el método por referencia
-
+*    ### 11. Proyecto estudiantes Parte 1
+           * 11.1 Instalación MySQL
+           * 11.2 Diferentes Querys en MySQL -> Parte 1 y 2
+           * 11.4 Creamos la Clase Conexion -> Parte 1 y 2
+*    ### 12 Proyecto estudiantes Parte 2
+           * 12.1 Creamos la Clase entidad Estudiante
+           * 12.2 Listado de estudiantes con la Clase EstudianteDAO -> Parte 1, 2, 3 y 4  
+           * 12.3 Comenzamos con las pruebas del método listarEstudiantes() -> solucionamos algunos errores de conexión
+           * 12.4 Creamos en PersonaDAO() el método -> fin by id (buscarEstudiantePorId())
+           * 12.5 Hacemos las pruebas del método -> buscarEstudiantePorId()
+           * 12.6 Método agregarEstudiante() -> Parte 1 y 2
+           * 12.7 Comenzamos con las pruebas del Método -> agregarEstudiante() Parte 1 y 2
+           * 12.8 Agregamos el método -> modificarEstudiante()
+           * 12.9 Comenzamos con las pruebas del método -> modificarEstudiante()
+Este proyecto no lo hemos podido terminar en este semestre, vamos a terminarlo en el cuarto semestre, hemos dejado casi terminada la Clase de EstudianteDAO con todos sus métodos.
 
 ***
 
